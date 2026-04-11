@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "VoteBot",
+			"path": "../VoteBot"
+		},
+		{
+			"name": "main",
+			"path": "main"
+		},
+		{
+			"name": "motorMove.ino",
+			"path": "motorMove.ino"
+		}
+	],
+	"settings": {}
+}
